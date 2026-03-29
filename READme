@@ -1,0 +1,33 @@
+# Eco Badges Conversion Analysis
+
+## 📌 Business Problem
+Does adding an eco badge influence user conversion?
+
+## 🎯 Objective
+Evaluate whether the eco badge increases conversion rate using A/B testing.
+
+## 📊 Dataset
+- ~290K users
+- Control vs Treatment groups
+- Variables: conversion, country, timestamp
+
+## 🧠 Methodology
+- Data cleaning
+- Conversion rate comparison
+- Z-test for proportions
+- Logistic regression (optional)
+
+## 📈 Key Results
+- No statistically significant difference detected
+- Treatment effect is minimal
+- Badge does NOT meaningfully impact conversions
+
+## 💡 Business Insight
+Adding an eco badge alone is not enough to influence user behavior.
+
+## 🛠 Tools
+Python, Pandas, SciPy, Statsmodels
+
+## 🔗 Links
+- Notebook: [link]
+- Portfolio: (you’ll add this after)
